@@ -2,7 +2,7 @@
 
 Personal portfolio of Asif Ahmed Nejum, a final-year Computer Science & Engineering student at Independent University, Bangladesh (IUB).
 
-**Live site:** _add your Vercel or GitHub Pages link here_
+**Live site:** https://iamasif.vercel.app/
 
 ![Preview of the portfolio](assets/preview.jpg)
 
@@ -19,8 +19,8 @@ Plain HTML and CSS, with no framework and no build step. Fonts are Newsreader, I
 
 ## Run it locally
 ```bash
-git clone https://github.com/asifahmed36/portfolio.git
-cd portfolio
+git clone https://github.com/asifahmed36/asif-portfolio.git
+cd asif-portfolio
 python3 -m http.server 8000
 ```
 Then open http://localhost:8000. You can also just double-click `index.html`.

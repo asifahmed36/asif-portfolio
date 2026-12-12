@@ -1,6 +1,6 @@
 # Asif Ahmed Nejum
 
-Personal portfolio of Asif Ahmed Nejum,Computer Science & Engineering student at Independent University, Bangladesh (IUB).
+Personal portfolio of Asif Ahmed Nejum,Computer Science student at Independent University, Bangladesh (IUB).
 
 **Live site:** https://iamasif.vercel.app/
 

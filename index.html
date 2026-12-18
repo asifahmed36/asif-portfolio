@@ -308,6 +308,22 @@
     }, { rootMargin: '-45% 0px -50% 0px' });
     ['about', 'work', 'research', 'skills', 'contact'].forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
   }
+    // Scroll animations (for animations 3 and 4)
+  (function () {
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var els = document.querySelectorAll('.block, .contact .wrap, .project, .skill-card, .tags li, .certs li');
+    document.querySelectorAll('.project, .skill-card, .tags li, .certs li').forEach(function (el) {
+      var i = Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.style.setProperty('--d', Math.min(i * (el.matches('.tags li') ? 0.04 : 0.1), 0.6) + 's');
+    });
+    document.documentElement.classList.add('anim');
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); seen.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (el) { seen.observe(el); });
+  })();
 </script>
 </body>
 </html>

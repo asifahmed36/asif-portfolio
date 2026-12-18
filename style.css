@@ -213,10 +213,9 @@ h1 em { font-style: italic; color: var(--accent); }
 }
 .badge strong { color: var(--ink); font-weight: 500; font-size: 14px; }
 .badge { padding: 11px 16px 11px 14px; }
-.dot { position: relative; width: 9px; height: 9px; border-radius: 50%; background: #2f9a5f; flex: none; }
-.dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #2f9a5f; animation: pulse 1.8s ease-out infinite; }
-@keyframes pulse { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(2.8); opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .dot::after { animation: none; } }
+.dot { position: relative; width: 9px; height: 9px; border-radius: 50%; background: #2f9a5f; flex: none; animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(47, 154, 95, .55); } 50% { box-shadow: 0 0 0 7px rgba(47, 154, 95, 0); } }
+@media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
 
 /* facts row */
 .facts {
